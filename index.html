@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Architecture of Inquiry: Mastering W/h Words | Global English Academy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#232a3c",
+                      "background": "#0c1324",
+                      "on-tertiary": "#283044",
+                      "surface-container-lowest": "#070e1e",
+                      "surface-container-low": "#141b2c",
+                      "error": "#ffb4ab",
+                      "on-tertiary-fixed-variant": "#3e465c",
+                      "secondary-container": "#38485d",
+                      "on-error": "#690005",
+                      "error-container": "#93000a",
+                      "on-primary-container": "#636565",
+                      "on-surface-variant": "#c5c6cb",
+                      "tertiary-fixed-dim": "#bec6e0",
+                      "on-error-container": "#ffdad6",
+                      "on-primary-fixed": "#1a1c1c",
+                      "surface-tint": "#c6c6c7",
+                      "surface-container": "#191f31",
+                      "surface-dim": "#0c1324",
+                      "outline": "#8e9192",
+                      "primary": "#ffffff",
+                      "surface-variant": "#2e3447",
+                      "surface-bright": "#32394c",
+                      "inverse-primary": "#5d5f5f",
+                      "secondary": "#b7c8e1",
+                      "primary-fixed": "#e2e2e2",
+                      "on-secondary-container": "#a6b6cf",
+                      "on-primary-fixed-variant": "#454747",
+                      "secondary-fixed": "#d3e4fe",
+                      "surface-container-highest": "#2e3447",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "outline-variant": "#44474a",
+                      "on-tertiary-fixed": "#131b2f",
+                      "on-secondary-fixed": "#0b1c2f",
+                      "on-background": "#dce2fa",
+                      "inverse-surface": "#dce2fa",
+                      "tertiary-fixed": "#dae2fd",
+                      "tertiary": "#ffffff",
+                      "primary-container": "#e2e2e2",
+                      "on-surface": "#dce2fa",
+                      "surface": "#0c1324",
+                      "primary-fixed-dim": "#c6c6c7",
+                      "tertiary-container": "#dae2fd",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "inverse-on-surface": "#293042",
+                      "on-tertiary-container": "#5c647b",
+                      "on-primary": "#2f3131",
+                      "on-secondary": "#213145"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "max-width": "1440px",
+                      "section-gap": "120px",
+                      "margin-desktop": "80px",
+                      "gutter": "32px",
+                      "margin-mobile": "20px",
+                      "article-width": "720px"
+              },
+              "fontFamily": {
+                      "display-lg": [
+                              "\"Source Serif 4\""
+                      ],
+                      "label-caps": [
+                              "Inter"
+                      ],
+                      "body-xl": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "\"Source Serif 4\""
+                      ],
+                      "display-sm": [
+                              "\"Source Serif 4\""
+                      ],
+                      "headline-lg": [
+                              "\"Source Serif 4\""
+                      ],
+                      "caption": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "72px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-xl": [
+                              "20px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-sm": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "caption": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased min-h-screen selection:bg-secondary selection:text-on-secondary">
+<!-- Progress Indicator -->
+<div class="fixed top-0 left-0 h-[2px] bg-secondary z-[60] w-full origin-left scale-x-0 transition-transform duration-150 ease-out" id="reading-progress"></div>
+<!-- Top Navigation (Shared Component) -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 duration-300 ease-in-out">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-max-width mx-auto">
+<a class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg font-bold text-primary tracking-tight" href="#">
+                Global English Academy
+            </a>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-primary border-b-2 border-primary pb-1 font-body-md text-body-md transition-colors duration-300" href="#">Masterclasses</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md duration-300" href="#">Articles</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md duration-300" href="#">AI Tutor</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md duration-300" href="#">Archive</a>
+<button class="bg-primary text-on-primary font-body-md px-6 py-2 rounded transition-opacity hover:opacity-80">
+                    Subscribe
+                </button>
+</nav>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-[100px] pb-section-gap px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto">
+<!-- Hero Section -->
+<section class="max-w-[900px] mx-auto text-center mb-section-gap pt-12">
+<p class="font-label-caps text-label-caps text-secondary uppercase tracking-widest mb-6">Grammar Masterclass</p>
+<h1 class="font-display-sm md:font-display-lg text-display-sm md:text-display-lg text-primary mb-6">
+                The Architecture of Inquiry:<br/>Mastering W/h Words
+            </h1>
+<p class="font-body-xl text-body-xl text-on-surface-variant max-w-[700px] mx-auto mb-12">
+                Master the art of academic questioning and information gathering. Transform simple curiosity into rigorous academic investigation.
+            </p>
+<div class="relative w-full aspect-video rounded-xl overflow-hidden border border-outline-variant/30 group">
+<img alt="A sophisticated academic setting featuring a distinguished professor in a tweed jacket pointing to a glowing interactive digital whiteboard. The whiteboard displays a detailed matrix of W/h question words with academic examples. The room is styled as a classic library with rich wood paneling, bookshelves, a vintage desk lamp casting warm light, and a globe, creating a Scholastic Noir atmosphere." class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA452NeRysGJpflmolqMY5Nrh8ypzhR1VEwvRO1CgGii3rkM0hSVS3bxF_H43-7iSVo1gsUWbw1MgvuiU-W6ZF_gtSKeEgkDQCpnLOSZncyUQvZiZgf1Wq6OCy0BWF1wq4P6ALtqCsBnBEVKkd4esafpgCz0SMriHCuXGPviySZ9ws2l48jQ_e3unIXV2OSVV9pwrYLtPHwAGx91qrebYtgJt2LuYxd3OTFporCppg1Kxdl59uc1KXp"/>
+<div class="absolute inset-0 bg-background/40 flex items-center justify-center group-hover:bg-background/30 transition-colors duration-300">
+<button class="w-20 h-20 rounded-full bg-primary/20 backdrop-blur-sm border border-primary/50 flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined text-4xl ml-2">play_arrow</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Main Content Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Sidebar -->
+<aside class="md:col-span-4 order-2 md:order-1">
+<div class="sticky top-[120px] bg-surface-container rounded-xl p-8 border border-outline-variant/30">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-6 pb-4 border-b border-outline-variant/30">Supplementary Archive</h3>
+<ul class="space-y-4">
+<li>
+<a class="flex items-start gap-4 p-4 rounded bg-surface-dim hover:bg-surface-container-low border border-outline-variant/30 hover:border-secondary transition-all duration-300 group" href="#">
+<span class="material-symbols-outlined text-secondary mt-1">picture_as_pdf</span>
+<div>
+<h4 class="font-body-md text-primary group-hover:text-secondary transition-colors">W/h Words Matrix PDF</h4>
+<p class="font-caption text-caption text-on-surface-variant mt-1">Comprehensive reference guide.</p>
+</div>
+</a>
+</li>
+<li>
+<a class="flex items-start gap-4 p-4 rounded bg-surface-dim hover:bg-surface-container-low border border-outline-variant/30 hover:border-secondary transition-all duration-300 group" href="#">
+<span class="material-symbols-outlined text-secondary mt-1">assignment</span>
+<div>
+<h4 class="font-body-md text-primary group-hover:text-secondary transition-colors">Practice Worksheet</h4>
+<p class="font-caption text-caption text-on-surface-variant mt-1">The Art of Asking exercises.</p>
+</div>
+</a>
+</li>
+</ul>
+</div>
+</aside>
+<!-- Article Content -->
+<article class="md:col-span-8 order-1 md:order-2 max-w-article-width">
+<!-- Learning Objectives -->
+<div class="bg-surface-container-low rounded-xl p-8 border border-outline-variant/30 mb-12">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">flag</span>
+                        Learning Objectives
+                    </h2>
+<ul class="space-y-4 text-body-md font-body-md text-on-surface-variant">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1 text-sm">check_circle</span>
+                            Identify and distinguish between different types of interrogative words.
+                        </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1 text-sm">check_circle</span>
+                            Master the syntactic structure of open and closed questions in formal English.
+                        </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1 text-sm">check_circle</span>
+                            Employ W/h words to drive critical inquiry and academic research.
+                        </li>
+</ul>
+</div>
+<!-- Core Content: Inquiry Framework -->
+<div class="mb-section-gap">
+<h2 class="font-display-sm text-display-sm text-primary mb-8 border-b border-outline-variant/30 pb-4">The Inquiry Framework</h2>
+<p class="font-body-xl text-body-xl text-on-surface-variant mb-8">
+                        The foundation of scholarly pursuit rests upon the precision of our questions. The interrogative pronouns and adverbs—commonly known as W/h words—serve as the architectural pillars of academic investigation.
+                    </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Card: Who -->
+<div class="bg-surface-container-low rounded p-6 border border-outline-variant/30 hover:border-secondary transition-colors duration-300">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-secondary mb-2">Who</h3>
+<p class="font-caption text-label-caps text-on-surface-variant uppercase tracking-widest mb-4">Subject / Object</p>
+<p class="font-body-md text-on-surface mb-4">Inquires about identity or personnel involved in a phenomenon.</p>
+<div class="bg-surface-dim p-4 rounded border-l-2 border-secondary">
+<p class="font-body-md text-on-surface-variant italic">"Who bears the primary responsibility for maintaining the integrity of the peer-review process?"</p>
+</div>
+</div>
+<!-- Card: What -->
+<div class="bg-surface-container-low rounded p-6 border border-outline-variant/30 hover:border-secondary transition-colors duration-300">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-secondary mb-2">What</h3>
+<p class="font-caption text-label-caps text-on-surface-variant uppercase tracking-widest mb-4">Things / Actions</p>
+<p class="font-body-md text-on-surface mb-4">Requests specific information regarding entities, concepts, or events.</p>
+<div class="bg-surface-dim p-4 rounded border-l-2 border-secondary">
+<p class="font-body-md text-on-surface-variant italic">"What are the long-term socioeconomic implications of rapid urbanization?"</p>
+</div>
+</div>
+<!-- Card: Where -->
+<div class="bg-surface-container-low rounded p-6 border border-outline-variant/30 hover:border-secondary transition-colors duration-300">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-secondary mb-2">Where</h3>
+<p class="font-caption text-label-caps text-on-surface-variant uppercase tracking-widest mb-4">Location / Context</p>
+<p class="font-body-md text-on-surface mb-4">Investigates spatial positioning or theoretical domains.</p>
+<div class="bg-surface-dim p-4 rounded border-l-2 border-secondary">
+<p class="font-body-md text-on-surface-variant italic">"Where does this emerging theory intersect with established classical paradigms?"</p>
+</div>
+</div>
+<!-- Card: When -->
+<div class="bg-surface-container-low rounded p-6 border border-outline-variant/30 hover:border-secondary transition-colors duration-300">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-secondary mb-2">When</h3>
+<p class="font-caption text-label-caps text-on-surface-variant uppercase tracking-widest mb-4">Time / Chronology</p>
+<p class="font-body-md text-on-surface mb-4">Seeks temporal coordinates or chronological sequencing.</p>
+<div class="bg-surface-dim p-4 rounded border-l-2 border-secondary">
+<p class="font-body-md text-on-surface-variant italic">"When did the shift from analog to digital preservation methods become the institutional standard?"</p>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full mt-section-gap bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-12 max-w-max-width mx-auto gap-8">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="font-headline-lg text-headline-lg text-primary">Global English Academy</span>
+<p class="font-caption text-caption text-outline">
+                    © 2024 Global English Academy. Scholarly Excellence in English Education.
+                </p>
+<a class="font-caption text-caption text-secondary hover:text-primary transition-colors flex items-center gap-2" href="https://www.facebook.com/share/1LU5qBGA8i/" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-sm">link</span>
+                    Curated by Mr. Zaafouri Abdelmalek
+                </a>
+</div>
+<nav class="flex gap-6 flex-wrap justify-center">
+<a class="font-caption text-caption text-outline hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-caption text-caption text-outline hover:text-primary transition-colors duration-200" href="#">Terms of Service</a>
+<a class="font-caption text-caption text-outline hover:text-primary transition-colors duration-200" href="#">Ethical AI</a>
+<a class="font-caption text-caption text-outline hover:text-primary transition-colors duration-200" href="#">Contact Support</a>
+</nav>
+</div>
+</footer>
+<script>
+        // Reading progress indicator
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('reading-progress').style.transform = `scaleX(${scrolled / 100})`;
+        });
+    </script>
+</body></html>
